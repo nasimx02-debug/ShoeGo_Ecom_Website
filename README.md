@@ -54,7 +54,7 @@ Welcome to **ShoeGo**, a modern and responsive web app for buying shoes online.
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your‑username>/shoego.git
+git clone https://github.com/ismailichuu/shoego.git
 cd shoego
 
 # 2. Install dependencies
